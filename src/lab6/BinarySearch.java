@@ -14,9 +14,9 @@ public class BinarySearch {
                 return arr[mid];
             }
             if(arr[mid] > target) {
-                left = mid - 1 ;
+                right = mid - 1 ;
             } else {
-                right = mid + 1;
+                left = mid + 1;
             }
         }
         if(Math.abs(arr[left] - target) < Math.abs(arr[right] - target)) {
